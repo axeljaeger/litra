@@ -1,5 +1,6 @@
 # Litra
-*Progressive Web App to control logitech Litra Glow streaming lights.*
+
+_Progressive Web App to control logitech Litra Glow streaming lights._
 
 ![animation](./litra.gif)
 
@@ -9,12 +10,15 @@
 [![WebHID](https://img.shields.io/badge/WebHID-404041?logo=mdnwebdocs)](https://developer.mozilla.org/en-US/docs/Web/API/WebHID_API)
 
 ## Try it out
+
 Litra is hosted on [Cloudflare Pages](https://litra.pages.dev/). There, you can try out the application and if you like it, you can install the app using your browsers PWA installation mechanism.
 
 ## Platform support
+
 The technical foundation is the [WebHID API](https://developer.mozilla.org/en-US/docs/Web/API/WebHID_API). This API is only supported on Chrome and Edge and Opera. The application has been successfully tested on both Mac and Windows.
 
 ## Development
+
 Litra is developed using TypeScript, Lit, Vite and the WebHID API.
 
 ```bash
