@@ -1,5 +1,5 @@
 # .github/workflows/chromatic.yml
-name: 'Chromatic'
+name: "Chromatic"
 
 # Event for the workflow
 on: push
@@ -16,8 +16,8 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
-            node-version: 20
-            cache: 'npm'
+          node-version: 20
+          cache: "npm"
       - name: Install dependencies
         run: npm ci
       - name: Publish to Chromatic
